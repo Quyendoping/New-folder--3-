@@ -1,0 +1,185 @@
+body {
+    background-color: #231c1c;
+    /* nền đen */
+    background-image:
+        radial-gradient(ellipse at bottom center,
+            rgba(120, 50, 20, 0.6) 0%,
+            /* màu cam/nâu */
+            rgba(80, 20, 80, 0.4) 40%,
+            /* màu tím */
+            transparent 70%);
+    min-height: 300vh;
+    font-family: 'Inter', sans-serif;
+}
+
+ul,
+li {
+    list-style-type: none;
+}
+
+a,
+p,
+h1,
+span {
+    text-decoration: none;
+    color: white;
+}
+
+img {
+    max-width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+
+}
+
+.logo {
+    display: flex;
+    text-align: center;
+    gap: 8px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.sign-in {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn {
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    background-color: white;
+
+}
+
+.btn:hover {
+    background-color: blanchedalmond;
+}
+
+.main {
+    padding-top: 80px;
+}
+
+.hero {
+    color: rgba(255, 255, 255, 0.6);
+    text-align: center;
+
+}
+
+.text {
+    font-size: 50px;
+    font-weight: 400;
+    color: white;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.btn-white {
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    background-color: white;
+    cursor: pointer;
+
+}
+
+.btn-dark {
+    border: white 1px solid;
+    padding: 8px 18px;
+    border-radius: 6px;
+    color: white;
+    background-color: transparent;
+
+
+}
+
+.btn-white:hover {
+    background-color: aqua;
+    color: white;
+}
+
+.btn-dark:hover {
+    background-color: aquamarine;
+    color: #0a0a0a;
+}
+
+h2,
+h3 {
+    color: white;
+}
+
+p {
+    color: #6e6666;
+}
+
+
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+}
+
+.card {
+
+    border: 3px solid rgb(199, 164, 164);
+    border-radius: 12px;
+
+
+}
+
+.text-1 {
+    text-align: center;
+    padding: 20px;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+    color: white;
+    background-color: transparent;
+    border-radius: 30px;
+    border: #231c1c 1px;
+    font-weight: 800;
+
+}
+.cta {
+    text-align: center;
+}
+.pricing {
+  display: flex;
+  gap :20px
+}
+.card-pro {
+    flex: 1;
+ padding: 28px;
+    border-radius: 16px;
+    background: linear-gradient(160deg, #2a1500 0%, #1a1a1a 50%);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+.card-team {
+    flex: 1;
+    padding: 28px;
+    border-radius: 16px;
+    background: #111;
+    border: 1px solid rgba(255,255,255,0.08);
+}
